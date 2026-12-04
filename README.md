@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-InVintory is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+InVintory is a wine cellar management platform that helps collectors track, organize, and locate their wine collections. Founded by a father‑son duo after a broken bottle sparked the idea, the app offers features such as inventory tracking, valuation, and sharing with wine clubs. It serves both casual enthusiasts and professional sommeliers, providing tools for cataloging bottles, managing cellar space, and accessing expert recommendations.
+
+**Areas:** Wine · Cellar · Inventory · App · Collectors
+
+## InVintory on APIs.io
+
+Everything profiled for InVintory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/invintory/](https://apis.io/providers/invintory/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [InVintory API](https://apis.io/apis/invintory/invintory-api/) — InVintory API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostPartnersV1WinesActionsScanImageResponse](https://apis.io/schemas/invintory/invintory-post-partners-v1-wines-actions-scan-image-response/)
+- [PostScanImageResponse](https://apis.io/schemas/invintory/invintory-post-scan-image-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Invintory Context](https://apis.io/jsonld/invintory/invintory-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [InVintory API Rules](https://apis.io/rules/invintory/invintory-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [InVintory Domain Security](https://apis.io/security/invintory/invintory-domain-security/)
+- [InVintory Vulnerability Disclosure](https://apis.io/security/invintory/invintory-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [InVintory Plans Pricing](https://apis.io/plans/invintory/invintory-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://invintory.com/)
+- [Documentation](https://invintory.com/api/)
+- [API reference](https://api.invintorywines.com/partners/docs)
+- [Pricing](https://invintory.com/pricing/)
+- [Blog](https://invintory.com/blog/)
+- [Terms of service](https://invintory.com/terms-conditions/)
+- [Privacy policy](https://invintory.com/privacy-policy/)
+- [GitHub](https://github.com/invintory)
+
+## API Evangelist rating
+
+**Kin Score 49.7** — developing · rubric 0.27.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 49.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 60.0 |
+
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/invintory/](https://apis.io/providers/invintory/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for InVintory: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/invintory/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
